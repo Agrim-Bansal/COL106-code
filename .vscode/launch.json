@@ -6,8 +6,8 @@
       "type": "lldb",
       "request": "launch",
       "args": [],
-      "cwd": "extension-output-ms-vscode.cpptools-#2-C",
-      "program": "extension-output-ms-vscode.cpptools-#2-C/build/Debug/outDebug"
+      "cwd": "/Users/agrim/Home/DSA/labs/lab3",
+      "program": "/Users/agrim/Home/DSA/labs/lab3/build/Debug/outDebug"
     }
   ]
 }
